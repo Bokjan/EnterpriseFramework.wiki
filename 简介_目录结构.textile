@@ -1,0 +1,9 @@
+# index.php 入口文件
+# enterprise.php 启动框架
+# Action 控制器(MVC-C)
+# Base 基础函数
+# Conf 配置文件
+# Lib 框架代码
+# Model 模型(MVC-M)
+# Tpl 模板(MVC-V)
+# Vendor 第三方类
