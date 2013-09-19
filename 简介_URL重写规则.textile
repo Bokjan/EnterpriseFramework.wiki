@@ -1,24 +1,31 @@
 Apache规则：
-<pre><code><IfModule mod_rewrite.c>
+<pre><code>
+<IfModule mod_rewrite.c>
 RewriteEngine on
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteRule ^(.*)$ index.php/$1 [QSA,PT,L]
-</IfModule></code></pre>
+</IfModule>
+</code></pre>
 ***
 Nginx规则（需要配置Pathinfo）：
-`location / {
+<pre><code>
+location / {
     index  index.php;
     if (!-e $request_filename) { 
        rewrite  ^/(.*)$  /index.php/$1  last;
         break;
     }
-}`
+}
+</code></pre>
 ***
 IIS ISAPI_Rewrite，修改httpd.ini添加如下内容：
-`RewriteRule (.*)$ /index\.php\?s=$1 [I]`
+<pre><code>
+RewriteRule (.*)$ /index\.php\?s=$1 [I]
+</code></pre>
 高版本IIS，修改web.Config添加rewrite节点：
-`<rewrite>
+<pre><code>
+<rewrite>
 <rules>
 <rule name="OrgPage" stopProcessing="true">
 <match url="^(.*)$" />
@@ -30,4 +37,5 @@ IIS ISAPI_Rewrite，修改httpd.ini添加如下内容：
 <action type="Rewrite" url="index.php/{R:1}" />
 </rule>
 </rules>
-</rewrite>`
+</rewrite>
+</code></pre>
