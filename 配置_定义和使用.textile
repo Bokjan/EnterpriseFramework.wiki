@@ -6,6 +6,7 @@
 'SITE_NAME'=>'Enterprise Framework',
 //或'配置名'=>混合结构,如：
 'OTHER_INFO'=>array('NAME'=>'BOKJAN','ORG'=>'ZZ2Z','CONTACT'=>array('PHONE'=>'+86134****9676','EMAIL'=>'bokjan@outlook.com')),</code></pre>
+
 ***
 *使用配置*
 在开发过程中可以在任何位置使用C函数来取得配置值。
