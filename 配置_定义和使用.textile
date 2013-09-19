@@ -1,0 +1,14 @@
+*定义配置*
+配置文件为Conf/conf.php，使用返回数组方式。
+添加一条配置形如
+<pre><code>
+//'配置名'=>'配置值',如：
+'SITE_NAME'=>'Enterprise Framework',
+//或'配置名'=>混合结构,如：
+'OTHER_INFO'=>array('NAME'=>'BOKJAN','ORG'=>'ZZ2Z','CONTACT'=>array('PHONE'=>'+86134****9676','EMAIL'=>'bokjan@outlook.com')),</code></pre>
+***
+*使用配置*
+在开发过程中可以在任何位置使用C函数来取得配置值。
+以上述配置为例，若echo C('SITE_NAME');则输出为Enterprise Framework。
+若配置文件中不存在参数中的键名，则返回值为NULL。
+若不传入参数，则返回整个配置数组。
