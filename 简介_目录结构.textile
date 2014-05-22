@@ -1,6 +1,6 @@
 # index.php 入口文件
 # enterprise.php 启动框架
-# Action 控制器(MVC-C)
+# Controller 控制器(MVC-C)
 # Base 基础函数
 # Conf 配置文件
 # Lib 框架代码
