@@ -9,14 +9,13 @@ RewriteRule ^(.*)$ index.php/$1 [QSA,PT,L]
 </code></pre>
 
 ***
-Nginx规则（需要配置Pathinfo）：
+Nginx规则：
 <pre><code>
 location / {
-    index  index.php;
-    if (!-e $request_filename) { 
-       rewrite  ^/(.*)$  /index.php/$1  last;
-        break;
-    }
+	if(!-e $request_filename){
+		rewrite ^/(.*)$ /index.php last;
+		break;
+	}
 }
 </code></pre>
 
